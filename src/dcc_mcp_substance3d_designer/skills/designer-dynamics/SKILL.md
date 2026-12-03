@@ -4,7 +4,7 @@ description: >-
   Host dynamics skill - sweep an integer iteration-count parameter in a Substance 3D
   Designer graph and bake each pass as a separate verified texture.
 license: MIT
-compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.20.15+"
+compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

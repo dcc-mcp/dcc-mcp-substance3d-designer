@@ -662,7 +662,7 @@ def test_distribution_exposes_the_standard_lifecycle_contract():
 
     assert "[project.scripts]" in pyproject
     assert 'dcc-mcp-substance3d-designer = "dcc_mcp_substance3d_designer.install_cli:main"' in pyproject
-    assert "dcc-mcp-core>=0.20.15,<1.0.0" in pyproject
+    assert "dcc-mcp-core>=0.22.2,<1.0.0" in pyproject
     assert '"src/dcc_mcp_substance3d_designer/designer/**"' in pyproject
     assert '"install.md"' in pyproject
 
@@ -704,7 +704,7 @@ def test_install_runbook_and_ci_publish_the_canonical_contract():
         assert f"dcc-mcp-substance3d-designer {verb}" in runbook
     assert "--config-file" in runbook
     assert "directly_usable" in runbook
-    assert "dcc-mcp-core 0.20.15" in runbook
+    assert "dcc-mcp-core 0.22.2" in runbook
     assert "[Install SOP](install.md)" in readme
     assert "Install lifecycle smoke" in workflow
     assert "tests/test_install_lifecycle.py" in workflow

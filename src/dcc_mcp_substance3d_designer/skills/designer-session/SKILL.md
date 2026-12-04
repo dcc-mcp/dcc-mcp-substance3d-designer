@@ -84,7 +84,7 @@ native pixel format and source node/port. SAT export owns the renderer process t
 Save before closing a modified package; opening an already-open package preserves
 its in-memory edits. Use a new path to export SBSAR or save another package.
 
-### Reopen source and inspect compiled output
+## Reopen source and inspect compiled output
 
 `open_package` accepts `.sbs` and `.sbsar`; save paths remain `.sbs` only. To
 prove a source reopen, save and close its unmodified package, open the saved

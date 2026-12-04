@@ -4,7 +4,7 @@ description: >-
   Host plugin skill - inventory the Substance 3D Designer node modules that back
   built-in plugins, and probe which module-manager APIs the running build advertises.
 license: MIT
-compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.20.15+"
+compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

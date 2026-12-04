@@ -4,7 +4,7 @@ description: >-
   Host skill - bake lighting-response maps (normal, ambient occlusion, curvature,
   thickness, emissive) from a height or mask source in Substance 3D Designer.
 license: MIT
-compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.20.15+"
+compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

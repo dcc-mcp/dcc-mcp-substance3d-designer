@@ -4,7 +4,7 @@ description: >-
   Host animation skill - discover time-like Designer inputs and bake ordered frames
   by sweeping one of them across a bounded range.
 license: MIT
-compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.20.15+"
+compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

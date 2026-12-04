@@ -4,7 +4,7 @@ description: >-
   Host particle skill - bake parameter-driven variation tiles from a Substance 3D
   Designer graph and compose them into a sprite-sheet atlas.
 license: MIT
-compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.20.15+"
+compatibility: "Substance 3D Designer 12.1+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

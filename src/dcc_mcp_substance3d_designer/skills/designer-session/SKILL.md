@@ -5,7 +5,7 @@ description: >-
   Use when an Agent needs bounded node, connection, parameter, gradient, output, package,
   resource, map, or SBSAR operations instead of arbitrary Python execution.
 license: MIT
-compatibility: "Substance 3D Designer Python 3.9+; dcc-mcp-core 0.20.15+"
+compatibility: "Substance 3D Designer Python 3.9+; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

@@ -662,7 +662,7 @@ def test_distribution_exposes_the_standard_lifecycle_contract():
 
     assert "[project.scripts]" in pyproject
     assert 'dcc-mcp-substance3d-designer = "dcc_mcp_substance3d_designer.install_cli:main"' in pyproject
-    assert "dcc-mcp-core>=0.20.15,<1.0.0" in pyproject
+    assert "dcc-mcp-core>=0.22.2,<1.0.0" in pyproject
     assert '"src/dcc_mcp_substance3d_designer/designer/**"' in pyproject
     assert '"install.md"' in pyproject
 

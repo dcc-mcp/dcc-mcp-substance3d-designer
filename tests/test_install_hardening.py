@@ -78,10 +78,10 @@ def test_uses_released_core_contract_and_official_schema() -> None:
         "dcc_mcp_substance3d_designer_plugin.py",
     ).read_text(encoding="utf-8")
 
-    assert _installer.MIN_CORE_VERSION == "0.20.15"
-    assert "dcc-mcp-core>=0.20.15,<1.0.0" in pyproject
-    assert skill_metadata and all("dcc-mcp-core 0.20.15+" in metadata for metadata in skill_metadata)
-    assert '"min_core_version": "0.20.15"' in bundled_plugin
+    assert _installer.MIN_CORE_VERSION == "0.22.2"
+    assert "dcc-mcp-core>=0.22.2,<1.0.0" in pyproject
+    assert skill_metadata and all("dcc-mcp-core 0.22.2+" in metadata for metadata in skill_metadata)
+    assert '"min_core_version": "0.22.2"' in bundled_plugin
     assert not root.joinpath("src", "dcc_mcp_substance3d_designer", "_install_contract.py").exists()
 
     from dcc_mcp_core.deployment import load_install_sop_schema

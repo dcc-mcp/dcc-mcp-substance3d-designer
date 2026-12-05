@@ -8,7 +8,7 @@ modify a global shell profile, system registry, or the Designer application dire
 
 - Adobe Substance 3D Designer 12.1 or newer.
 - A Python interpreter matching Designer's embedded Python ABI.
-- `dcc-mcp-core>=0.20.15` and this adapter installed in that interpreter.
+- `dcc-mcp-core>=0.22.2` and this adapter installed in that interpreter.
 - Permission to write the current user's `~/.dcc-mcp` directory.
 
 The installer inspects `plugins/pythonsdk` for versioned Windows Python DLLs and

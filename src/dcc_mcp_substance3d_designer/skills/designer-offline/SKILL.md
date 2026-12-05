@@ -5,7 +5,7 @@ description: >-
   SBSAR maps and bake pinned UV0 mesh positions and FBX colour IDs with installed official
   Substance tools without a Designer GUI.
 license: MIT
-compatibility: "Installed sbscooker/sbsrender; optional substance3d_baker/FFmpeg for positions; dcc-mcp-core 0.20.15+"
+compatibility: "Installed sbscooker/sbsrender; optional substance3d_baker/FFmpeg for positions; dcc-mcp-core 0.22.2+"
 allowed-tools: Python
 metadata:
   dcc-mcp:

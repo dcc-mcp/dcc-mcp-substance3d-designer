@@ -128,9 +128,28 @@ Substance 3D Designer adapter for the DCC Model Context Protocol (MCP).
 The package runs an embedded Streamable HTTP MCP server inside Designer, so
 tools execute through Designer's Qt main thread instead of a separate process.
 
-## Install and load
+## Install and load the adapter
 
-Follow the canonical [Install SOP](install.md) for automatic host discovery, a zero-write plan,
+The standard path is the official `dccmcp` CLI. Create a session from a running
+Designer instance, then discover and call the adapter through the CLI:
+
+```bash
+dccmcp dcc-types
+dccmcp list
+dccmcp search --query "<task>" --dcc-type substance3d_designer
+dccmcp call <tool-slug> --json '{"key":"value"}'
+```
+
+`dccmcp` must discover the Designer adapter session before these calls work. The
+adapter runs an embedded Streamable HTTP MCP server inside Designer so tools
+execute on the host Qt main thread; direct discovery details are in the
+[Install SOP](install.md).
+
+### Host-side installation
+
+Use the adapter's lifecycle CLI only to prepare or repair the Designer-side
+plugin for a locally installed, licensed host. Follow the canonical
+[Install SOP](install.md) for automatic host discovery, a zero-write plan,
 staged installation, receipt-owned uninstall, and verify-to-usable diagnostics:
 
 ```bash
@@ -139,10 +158,13 @@ dcc-mcp-substance3d-designer install --dcc-path "/path/to/Designer" --python pyt
 dcc-mcp-substance3d-designer install --dcc-path "/path/to/Designer" --python python3.11 --json --yes
 ```
 
-The receipted launcher preserves existing `SBS_DESIGNER_PYTHON_PATH` and `PYTHONPATH` values while
-adding the dedicated plugin. A source checkout may still be loaded interactively through **Tools >
-Plugin Manager** as documented in the SOP. Each adapter instance uses an OS-assigned port and
-registers it for CLI discovery.
+This path requires a Python interpreter matching Designer's embedded ABI and a
+locally installed host; it is not an alternative control surface to `dccmcp`.
+The receipted launcher preserves existing `SBS_DESIGNER_PYTHON_PATH` and
+`PYTHONPATH` values while adding the dedicated plugin. A source checkout may
+still be loaded interactively through **Tools > Plugin Manager** as documented
+in the SOP, for local source development only. Each adapter instance uses an
+OS-assigned port and registers it for CLI discovery.
 Connect through the stable gateway at `http://127.0.0.1:9765/mcp`; set
 `DCC_MCP_SUBSTANCE3D_DESIGNER_PORT` only when a fixed direct endpoint is required.
 Standard `DCC_MCP_GATEWAY_PORT` and `DCC_MCP_REGISTRY_DIR` settings are also honoured.
@@ -264,6 +286,10 @@ drive one shared engine that re-evaluates a deterministic graph after a typed
 input changes, and each states that boundary in its `SKILL.md`.
 
 ## Development
+
+This adapter requires Python 3.9+ and `dcc-mcp-core>=0.22.2,<1.0.0`. The
+Substance 3D Designer host exception does not change the organization's Python
+3.7 compatibility policy for shared packages.
 
 ```bash
 python -m pip install -e ".[dev]"

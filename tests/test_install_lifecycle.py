@@ -704,7 +704,7 @@ def test_install_runbook_and_ci_publish_the_canonical_contract():
         assert f"dcc-mcp-substance3d-designer {verb}" in runbook
     assert "--config-file" in runbook
     assert "directly_usable" in runbook
-    assert "dcc-mcp-core 0.20.15" in runbook
+    assert "dcc-mcp-core 0.22.2" in runbook
     assert "[Install SOP](install.md)" in readme
     assert "Install lifecycle smoke" in workflow
     assert "tests/test_install_lifecycle.py" in workflow

@@ -48,7 +48,7 @@ The JSON contract uses exit codes `0` (ok), `10` (preflight), `20` (acquire), `3
 or `file_edit`; a copied file alone is never reported as a usable installation.
 
 The lifecycle uses the official schema, exit codes, and managed-file primitives released in
-`dcc-mcp-core 0.20.15`; it fails closed when that public contract is unavailable.
+`dcc-mcp-core 0.22.2`; it fails closed when that public contract is unavailable.
 
 ## Manual path
 

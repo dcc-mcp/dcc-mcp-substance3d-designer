@@ -1,0 +1,42 @@
+{
+  "product": "DCC Buddy",
+  "host": "substance3d_designer",
+  "source": "dcc-mcp/artwork",
+  "revision": "93d5f7b55ddb6877c1e3857d3e64252e6b17d667",
+  "version": "0.2.0-rc.1",
+  "manifest": "studio/adapters/manifest.json",
+  "manifestSha256": "29e3a18cd433cdf2c53e8a2fc39cbd134d61b2cbda1989c59490e35a804f4e74",
+  "assets": [
+    {
+      "path": "docs/assets/dcc-mcp-substance3d-designer.svg",
+      "source": "studio/adapters/substance3d_designer/lockup-light.svg",
+      "sha256": "ec4da0528a94cd1f566e8a6501dffada11528d88fc503f5573d18f12c6c859bb"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-substance3d-designer-dark.svg",
+      "source": "studio/adapters/substance3d_designer/lockup-dark.svg",
+      "sha256": "d4fed6516827bd79814dc06cffa39cf058ed54a5602d0e552c929304c3faa733"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-substance3d-designer-icon.svg",
+      "source": "studio/adapters/substance3d_designer/icon-light.svg",
+      "sha256": "63d5c6339d5f043622b3b2d735b7ef9bda08670bfbe356266d08cd56a1ac75cf"
+    },
+    {
+      "path": "docs/assets/dcc-buddy-substance3d-designer-icon-dark.svg",
+      "source": "studio/adapters/substance3d_designer/icon-dark.svg",
+      "sha256": "4de93d77dafac046301a1eb381c6db3b38a6ce2a7de9d1bae52d3eff91ac8b45"
+    },
+    {
+      "path": "src/dcc_mcp_substance3d_designer/dcc-buddy-designer.png",
+      "source": "studio/adapters/substance3d_designer/icon-dark.svg",
+      "sourceSha256": "4de93d77dafac046301a1eb381c6db3b38a6ce2a7de9d1bae52d3eff91ac8b45",
+      "sha256": "cb097ca7575431a0c69e1d2f82b4cbe388ca3a685da5e18a4fbc853f045f219c",
+      "render": {
+        "engine": "@resvg/resvg-js 2.6.2",
+        "width": 32,
+        "height": 32
+      }
+    }
+  ]
+}

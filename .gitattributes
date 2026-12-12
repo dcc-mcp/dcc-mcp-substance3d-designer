@@ -1,1 +1,7 @@
 tests/fixtures/native-color/*.fbx binary
+
+# Keep the reviewed adapter SVG bytes stable across checkouts.
+/docs/assets/dcc-mcp-substance3d-designer.svg text eol=lf
+/docs/assets/dcc-buddy-substance3d-designer-dark.svg text eol=lf
+/docs/assets/dcc-buddy-substance3d-designer-icon.svg text eol=lf
+/docs/assets/dcc-buddy-substance3d-designer-icon-dark.svg text eol=lf

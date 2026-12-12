@@ -75,7 +75,7 @@ def test_add_menu_uses_binding_specific_qaction(monkeypatch, qt) -> None:
     menu.add_menu()
 
     actions = main_window.menu_bar.menu.actions
-    assert [action.text for action in actions] == ["Copy Instance ID", "Server Info", "About DCC MCP"]
+    assert [action.text for action in actions] == ["Copy Instance ID", "Server Info", "About DCC Buddy"]
     assert [action.triggered.callback for action in actions] == [
         menu._copy_instance_id,
         menu._show_server_info,
@@ -102,4 +102,4 @@ def test_add_menu_logs_registration_failure(monkeypatch, caplog) -> None:
     with caplog.at_level(logging.ERROR, logger=menu.__name__):
         menu.add_menu()
 
-    assert "Failed to add the DCC MCP menu" in caplog.text
+    assert "Failed to add the DCC Buddy menu" in caplog.text

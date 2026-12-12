@@ -1,5 +1,10 @@
 # Substance 3D Designer Install SOP
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/dcc-buddy-substance3d-designer-icon-dark.svg">
+  <img align="right" src="docs/assets/dcc-buddy-substance3d-designer-icon.svg" width="32" height="32" alt="">
+</picture>
+
 This is the canonical Agent-facing installation path for the Designer adapter. The installer
 creates a user-owned launcher and a receipt under `~/.dcc-mcp/substance3d_designer`; it does not
 modify a global shell profile, system registry, or the Designer application directory.

@@ -1,6 +1,6 @@
-"""Unified DCC MCP menu for Substance 3D Designer.
+"""Unified DCC Buddy menu for Substance 3D Designer.
 
-Provides Copy Instance ID, Server Info, and About DCC MCP menu actions
+Provides Copy Instance ID, Server Info, and About DCC Buddy menu actions
 registered in Designer's menu bar, aligned with the unified menu structure
 from Maya (PIP-2799) and Houdini (PIP-2796).
 """
@@ -63,7 +63,7 @@ def _find_main_window():
 
 
 def _resolve_instance_id() -> Optional[str]:
-    """Extract the DCC MCP instance UUID from the running server."""
+    """Extract the DCC Buddy instance UUID from the running server."""
     server = get_server()
     if server is None:
         return None
@@ -146,7 +146,7 @@ def _set_clipboard_text(text: str) -> None:
 
 
 def _copy_instance_id() -> None:
-    """Copy the DCC MCP instance UUID to the system clipboard."""
+    """Copy the DCC Buddy instance UUID to the system clipboard."""
     instance_id = _resolve_instance_id()
     if not instance_id:
         _show_warning("Instance ID not available. Is the server running?")
@@ -156,7 +156,7 @@ def _copy_instance_id() -> None:
     except RuntimeError:
         _show_warning("Unable to access system clipboard (no PySide binding available)")
         return
-    print(f"DCC MCP: Instance ID copied to clipboard: {instance_id}")  # noqa: T201
+    print(f"DCC Buddy: Instance ID copied to clipboard: {instance_id}")  # noqa: T201
     try:
         _show_status_message(f"Instance ID copied: {instance_id}")
     except Exception:
@@ -182,7 +182,7 @@ def _show_server_info() -> None:
         pass
 
     lines = [
-        "DCC MCP — Server Info",
+        "DCC Buddy — Server Info",
         "",
         f"Instance UUID: {instance_id or 'N/A'}",
         f"DCC: Substance 3D Designer {designer_version}",
@@ -194,7 +194,7 @@ def _show_server_info() -> None:
         f"Adapter Version: {__version__}",
         f"Python: {sys.version.split()[0]}",
     ]
-    _show_info_dialog("DCC MCP — Server Info", "\n".join(lines))
+    _show_info_dialog("DCC Buddy — Server Info", "\n".join(lines))
 
 
 def _show_about() -> None:
@@ -205,10 +205,10 @@ def _show_about() -> None:
         f"Substance 3D Designer {designer_version}",
         f"Python {sys.version.split()[0]}",
         "",
-        "DCC MCP — AI-driven DCC automation.",
+        "DCC Buddy — AI-driven DCC automation.",
         "https://github.com/dcc-mcp/dcc-mcp-substance3d-designer",
     ]
-    _show_info_dialog("About DCC MCP", "\n".join(lines))
+    _show_info_dialog("About DCC Buddy", "\n".join(lines))
 
 
 # ── UI helpers ───────────────────────────────────────────────────────────────
@@ -231,25 +231,25 @@ def _show_warning(message: str) -> None:
     qt = _get_qt_binding()
     if qt is not None:
         try:
-            qt.QtWidgets.QMessageBox.warning(None, "DCC MCP", message)
+            qt.QtWidgets.QMessageBox.warning(None, "DCC Buddy", message)
             return
         except Exception:
             pass
-    print(f"DCC MCP: {message}")  # noqa: T201
+    print(f"DCC Buddy: {message}")  # noqa: T201
 
 
 def _show_status_message(message: str) -> None:
     """Show a transient status message."""
     # Substance Designer does not expose a status bar API.
     # Use print as the primary feedback channel.
-    print(f"DCC MCP: {message}")  # noqa: T201
+    print(f"DCC Buddy: {message}")  # noqa: T201
 
 
 # ── menu registration / deregistration ───────────────────────────────────────
 
 
 def add_menu() -> None:
-    """Add the unified DCC MCP menu to Designer's menu bar."""
+    """Add the unified DCC Buddy menu to Designer's menu bar."""
     global _menu_ref, _menu_actions
 
     if _menu_ref is not None:
@@ -269,7 +269,7 @@ def add_menu() -> None:
 
     dcc_menu = None
     try:
-        dcc_menu = menu_bar.addMenu("DCC MCP")
+        dcc_menu = menu_bar.addMenu("DCC Buddy")
         action_type = getattr(qt.QtGui, "QAction", None) or qt.QtWidgets.QAction
 
         copy_action = action_type("Copy Instance ID", main_window)
@@ -284,25 +284,28 @@ def add_menu() -> None:
 
         dcc_menu.addSeparator()
 
-        about_action = action_type("About DCC MCP", main_window)
+        about_action = action_type("About DCC Buddy", main_window)
+        icon_type = getattr(qt.QtGui, "QIcon", None)
+        if icon_type is not None:
+            about_action.setIcon(icon_type(os.path.join(os.path.dirname(__file__), "dcc-buddy-designer.png")))
         about_action.triggered.connect(_show_about)
         dcc_menu.addAction(about_action)
         _menu_actions.append(about_action)
 
         _menu_ref = dcc_menu
     except Exception:
-        logger.exception("Failed to add the DCC MCP menu")
+        logger.exception("Failed to add the DCC Buddy menu")
         if dcc_menu is not None:
             try:
                 dcc_menu.clear()
                 dcc_menu.deleteLater()
             except Exception:
-                logger.exception("Failed to clean up the incomplete DCC MCP menu")
+                logger.exception("Failed to clean up the incomplete DCC Buddy menu")
         _menu_actions.clear()
 
 
 def remove_menu() -> None:
-    """Remove the DCC MCP menu from Designer's menu bar."""
+    """Remove the DCC Buddy menu from Designer's menu bar."""
     global _menu_ref, _menu_actions
 
     if _menu_ref is not None:
@@ -310,7 +313,7 @@ def remove_menu() -> None:
             _menu_ref.clear()
             _menu_ref.deleteLater()
         except Exception:
-            logger.exception("Failed to remove the DCC MCP menu")
+            logger.exception("Failed to remove the DCC Buddy menu")
         _menu_ref = None
 
     _menu_actions.clear()

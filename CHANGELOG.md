@@ -1,5 +1,18 @@
 # Changelog
 
+## [0.10.0](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/compare/v0.9.1...v0.10.0) (2026-12-12)
+
+
+### Features
+
+* refresh DCC Buddy branding for Substance 3D Designer ([434b64b](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/434b64b4233e8129363c95aa856424ca093c1223))
+* refresh DCC Buddy branding for Substance 3D Designer ([7de31ae](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/7de31aeedb3f3931ac087fe91ca8119b7b79d8fb))
+
+
+### Documentation
+
+* align CLI setup and Core baseline ([379b6a1](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/379b6a1c12a6635e277c4f838e5abfe0216271da))
+
 ## [0.9.1](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/compare/v0.9.0...v0.9.1) (2026-12-05)
 
 

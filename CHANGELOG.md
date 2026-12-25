@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.10.1](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/compare/v0.10.0...v0.10.1) (2026-12-25)
+
+
+### Bug Fixes
+
+* activate Designer plugin through official startup ([#47](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/issues/47)) ([3ac24a0](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/3ac24a05cca2d96187847f663b4dead748261bd2))
+
 ## [0.10.0](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/compare/v0.9.1...v0.10.0) (2026-12-12)
 
 

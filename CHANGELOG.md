@@ -1,5 +1,19 @@
 # Changelog
 
+## [0.10.1](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/compare/v0.10.0...v0.10.1) (2026-12-29)
+
+
+### Bug Fixes
+
+* activate Designer plugin through official startup ([#47](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/issues/47)) ([3ac24a0](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/3ac24a05cca2d96187847f663b4dead748261bd2))
+* **ci:** update vx-just-toolchain reusable workflow to vx-org/vx ([770af6e](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/770af6ece9751824b2aa28abdbc24dc39ba9c4cc))
+
+
+### Documentation
+
+* refresh the generated DCC Buddy host matrix pointer ([c3d10a0](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/c3d10a04c6c7c02115de7c1b79ddb9438adbd19a))
+* refresh the generated DCC Buddy host matrix pointer ([4ea2412](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/commit/4ea2412ce58e70f3b28ab5579ab14c226ebcf0ac))
+
 ## [0.10.0](https://github.com/dcc-mcp/dcc-mcp-substance3d-designer/compare/v0.9.1...v0.10.0) (2026-12-12)
 
 
